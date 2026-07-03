@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class AuthService {
-  private apiUrl = 'http://localhost:5000/api';
+  private apiUrl = 'http://za-webapp-cwd5ducvfwdydxe0.centralindia-01.azurewebsites.net/api';
   private tokenKey = 'token';
 
   constructor(private http: HttpClient) {}
